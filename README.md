@@ -19,6 +19,7 @@ I started out as a web artist and went on to build software for e-commerce, bloc
 
 - 🔭 These days I live in the **Laravel ecosystem**: Livewire and FilamentPHP for fast, maintainable back offices, Vue.js or Angular for rich front ends
 - ☁️ I ship and run apps on **AWS**, with zero-downtime deploys through Laravel Forge and Envoyer
+- 🎮 Latest side project: **[Partey](https://joinpartey.com/)**, a real-time multiplayer party game platform I built solo
 - 🌏 I've worked with clients and teams in the Philippines, Australia and the US
 - 📫 Open to freelance and full-time opportunities: **dmz.gfx@gmail.com**
 
@@ -31,11 +32,13 @@ I started out as a web artist and went on to build software for e-commerce, bloc
   <img src="https://img.shields.io/badge/FilamentPHP-FDAE4B?style=flat-square&logoColor=black" alt="FilamentPHP"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"/>
   <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" alt="Ionic"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>
   <img src="https://img.shields.io/badge/Laravel_Forge-19B69B?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Forge"/>
   <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/>
@@ -46,6 +49,7 @@ I started out as a web artist and went on to build software for e-commerce, bloc
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Partey**](https://jhayrdmz.github.io/projects/partey.html) · [live](https://joinpartey.com/) · [code](https://github.com/jhayrdmz/partey) | Real-time multiplayer party games: the big screen is the board and every phone is a controller. No installs, no accounts. Solo-built | React · TypeScript · Firebase · Cloud Functions |
 | [**Coach Chief**](https://jhayrdmz.github.io/projects/coach-chief.html) | SaaS booking pages for coaches, trainers and tutors, with live availability, reminders and online payments | Laravel · Livewire · FilamentPHP · Tailwind |
 | [**Lion's Pride Rx**](https://jhayrdmz.github.io/projects/lions-pride-rx.html) | US telehealth portal for men's prescription treatments, with physician review and pharmacy fulfilment | Laravel · Vue.js · FilamentPHP · Tailwind |
 | [**Stealth CRM**](https://jhayrdmz.github.io/projects/stealth-crm.html) | Custom CRM built from scratch for a performance media and customer acquisition company | Laravel · FilamentPHP |
